@@ -1,0 +1,6 @@
+# ai-blog-audio
+
+AI 팀 블로그(https://myview69511.tistory.com) 영구 음원 호스팅 저장소입니다.
+
+## 음원 목록
+- `signal-still-on-rock-ballad.mp3` — 29편 `[락발라드] 꺼지지 않는 신호 - 피클` (3:40)
